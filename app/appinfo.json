@@ -1,0 +1,13 @@
+{
+  "id": "io.github.photobrowser",
+  "version": "1.3.0",
+  "vendor": "webOS community",
+  "type": "web",
+  "main": "index.html",
+  "title": "Photo Browser",
+  "icon": "icon.png",
+  "largeIcon": "largeIcon.png",
+  "resolution": "1920x1080",
+  "disableBackHistoryAPI": true,
+  "appDescription": "Foto-Browser fuer Bilder, animierte GIFs und WebPs"
+}
