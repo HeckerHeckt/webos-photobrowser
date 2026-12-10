@@ -1,0 +1,15 @@
+﻿{
+  "id": "io.github.photobrowser",
+  "version": "1.2.0",
+  "type": "web",
+  "title": "Photo Browser",
+  "appDescription": "Foto-Browser fuer Bilder, animierte GIFs und WebPs",
+  "iconUri": "https://raw.githubusercontent.com/HeckerHeckt/webos-photobrowser/main/app/largeIcon.png",
+  "sourceUrl": "https://github.com/HeckerHeckt/webos-photobrowser",
+  "rootRequired": true,
+  "ipkUrl": "https://raw.githubusercontent.com/HeckerHeckt/webos-photobrowser/main/io.github.photobrowser_1.2.0_all.ipk",
+  "ipkHash": {
+    "sha256": "e1f8aa6329897511ceca049dcd3615c62fa0ad1fff6d2a0c70ead6666c949a27"
+  }
+}
+
